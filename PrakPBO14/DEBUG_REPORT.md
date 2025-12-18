@@ -1,7 +1,7 @@
 # Laporan Debugging: Bug PPN
 
-**Nama:** [Muhammad Ariandra Anugrah]
-**NIM:** [2411102441273]
+**Nama:** [Muhammad Rio]
+**NIM:** [2411102441270]
 
 ## 1. Identifikasi Masalah
 * **Skenario:** Menghitung diskon 10% untuk harga 1000.
@@ -21,5 +21,6 @@ Saya mengaktifkan `pdb.set_trace()` dan melakukan langkah berikut:
 
 ## 3. Kesimpulan & Perbaikan
 **Akar Masalah:** Ditemukan baris kode tambahan `* 1.1` yang secara tidak sengaja menambahkan pajak 10% setelah diskon dipotong.
+
 
 **Perbaikan:** Menghapus baris pengali `* 1.1` tersebut agar hasil kembali sesuai logika bisnis (900.0).
